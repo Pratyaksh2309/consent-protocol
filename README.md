@@ -145,6 +145,61 @@ Explore full guides in `/docs`:
 
 ---
 
+## 🎯 Hackathon Implementation
+
+### ✅ Completed Features
+
+* **🔐 Simple Authentication System** - User registration, login, and session management
+* **🤖 AI Agents with Consent Control**:
+  * **Finance Assistant** - Spending analysis and budget recommendations
+  * **Health Tracker** - Wellness insights and health recommendations  
+  * **Smart Assistant** - Agent delegation via TrustLinks
+  * **Shopping Agent** - Personalized deal recommendations
+* **🔗 TrustLink Delegation** - Secure agent-to-agent task delegation
+* **🔒 AES-256-GCM Encryption** - All user data encrypted in vault
+* **🎫 HMAC-SHA256 Signed Tokens** - Cryptographic consent verification
+* **🧪 Comprehensive Test Suite** - Full pytest coverage
+
+### 🚀 Quick Start
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the demo
+python demo.py
+
+# Run tests
+pytest
+```
+
+### 🎮 Demo Walkthrough
+
+The `demo.py` script demonstrates:
+
+1. **User Registration & Login** with SimpleAuth
+2. **Consent Token Issuance** for different agent scopes
+3. **Finance Agent** - Store financial data, get spending analysis
+4. **Health Agent** - Log health metrics, get wellness insights
+5. **Shopping Agent** - Get personalized deals with consent
+6. **Smart Assistant** - Create TrustLinks and delegate tasks
+
+### 🏗️ Architecture
+
+```
+User Authentication (SimpleAuth)
+       ↓
+Consent Token Issuance (HMAC-SHA256)
+       ↓
+Agent Access Control (Scope Validation)
+       ↓
+Encrypted Data Storage (AES-256-GCM)
+       ↓
+TrustLink Delegation (Agent-to-Agent)
+```
+
+---
+
 ## 💡 Roadmap
 
 * [ ] Add persistent TrustLink registry (e.g. Redis)

@@ -25,12 +25,12 @@ class HushhShoppingAgent:
         if token.user_id != user_id:
             raise PermissionError("Token user ID does not match the provided user")
 
-        print(f"✅ Consent verified for user {user_id} and agent {self.agent_id} on scope {token.scope}")
+        print(f"Consent verified for user {user_id} and agent {self.agent_id} on scope {token.scope}")
 
         # Return mock personalized deals
         return [
-            "💻 10% off MacBook Air for Hushh users",
-            "🎧 Free AirPods with iPhone 16 preorder",
-            "📦 20% cashback on your next Amazon order",
-            "🛒 Curated fashion drops based on your inbox purchases"
+            "10% off MacBook Air for Hushh users",
+            "Free AirPods with iPhone 16 preorder",
+            "20% cashback on your next Amazon order",
+            "Curated fashion drops based on your inbox purchases"
         ]
